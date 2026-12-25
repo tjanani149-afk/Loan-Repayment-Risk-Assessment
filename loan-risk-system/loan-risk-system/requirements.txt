@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.6
+joblib>=1.3
+streamlit>=1.50
+pytest>=8.0
+# Optional: only for `python train.py --xgboost`
+# xgboost>=2.0

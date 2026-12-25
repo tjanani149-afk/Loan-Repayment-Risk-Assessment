@@ -1,0 +1,8 @@
+group,value,loans,observed_default_rate,mean_predicted_default,flag_rate,false_positive_rate,recall
+home_ownership,MORTGAGE,3560,0.1329,0.1323,0.3031,0.2663,0.5433
+home_ownership,OWN,630,0.1492,0.1381,0.3317,0.2873,0.5851
+home_ownership,RENT,3751,0.1504,0.1533,0.3903,0.3458,0.6418
+income_quartile,Q1 (lowest),2045,0.1707,0.1746,0.487,0.444,0.6963
+income_quartile,Q2,1934,0.152,0.148,0.3681,0.3299,0.5816
+income_quartile,Q3,2002,0.1284,0.1363,0.3067,0.2659,0.5837
+income_quartile,Q4 (highest),1977,0.1184,0.1115,0.2226,0.1888,0.4744
